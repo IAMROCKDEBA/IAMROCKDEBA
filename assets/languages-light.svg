@@ -13,7 +13,7 @@
 <text class="fi" x="34" y="50" font-family="DSMono4,ui-monospace,'SF Mono',Consolas,monospace" font-size="9.5" letter-spacing="2.8" fill="#8A847C" style="white-space:pre">COMPOSITION  ·  PUBLIC REPOS</text>
 <text class="fu" x="32" y="92" font-family="DSSerif,'Iowan Old Style','Palatino Linotype',Georgia,serif" font-size="34" fill="#0C0C0E">Mostly <tspan font-family="DSSerifIt,'Iowan Old Style','Palatino Linotype',Georgia,serif" font-size="34" font-style="italic">TypeScript</tspan>.</text>
 <rect x="34" y="112" width="422" height="10" rx="5" fill="rgba(12,12,14,0.10)"/>
-<rect class="dl" x="34" y="112" width="290.7" height="10" rx="5" fill="#6B55E6" style="animation-delay:0.3s"/><rect class="dl" x="327.7" y="112" width="120.3" height="10" rx="5" fill="#0F9A8E" style="animation-delay:0.42s"/><rect class="dl" x="451" y="112" width="4.67" height="10" rx="5" fill="#D2508F" style="animation-delay:0.54s"/>
+<rect class="dl" x="34" y="112" width="290.69" height="10" rx="5" fill="#6B55E6" style="animation-delay:0.3s"/><rect class="dl" x="327.69" y="112" width="120.3" height="10" rx="5" fill="#0F9A8E" style="animation-delay:0.42s"/><rect class="dl" x="451" y="112" width="4.67" height="10" rx="5" fill="#D2508F" style="animation-delay:0.54s"/>
 <g class="fu" style="animation-delay:0.45s">
 <circle cx="39" cy="167" r="5" fill="#6B55E6"/>
 <text x="56" y="172" font-family="DSSans4,-apple-system,'Segoe UI',Inter,Roboto,sans-serif" font-size="15" fill="#0C0C0E">TypeScript</text>
