@@ -42,7 +42,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/section-telemetry-dark.svg"><img src="assets/section-telemetry-light.svg" width="100%" alt="A year, measured"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg"><img src="assets/activity-light.svg" width="100%" alt="2,543 contributions in the last year, 225 active days, longest streak 33 days"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg"><img src="assets/activity-light.svg" width="100%" alt="2,555 contributions in the last year, 226 active days, longest streak 33 days"></picture>
 
 <p>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg"><img src="assets/languages-light.svg" width="49%" alt="Languages: TypeScript 70%, JavaScript 29%, Java 1%, Python 0%"></picture>
