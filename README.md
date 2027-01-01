@@ -1,4 +1,4 @@
-<!-- © 2026 Debarshi Sau. All rights reserved. Design, artwork and code may not be copied, modified or redistributed. See LICENSE. -->
+<!-- © 2027 Debarshi Sau. All rights reserved. Design, artwork and code may not be copied, modified or redistributed. See LICENSE. -->
 <div align="center">
 
 <a href="https://debarshisau.in"><picture><source media="(prefers-color-scheme: dark)" srcset="https://debarshi-profile.vercel.app/api/hero?theme=dark"><img src="https://debarshi-profile.vercel.app/api/hero?theme=light" width="100%" alt="Debarshi Sau, Full-Stack Engineer. Full-stack engineer crafting web and native Android products — secure, real-time, and obsessively polished. The dial shows the current time in Kolkata."></picture></a>
@@ -42,7 +42,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/section-telemetry-dark.svg"><img src="assets/section-telemetry-light.svg" width="100%" alt="A year, measured"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg"><img src="assets/activity-light.svg" width="100%" alt="2,695 contributions in the last year, 241 active days, longest streak 33 days"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg"><img src="assets/activity-light.svg" width="100%" alt="2,698 contributions in the last year, 241 active days, longest streak 33 days"></picture>
 
 <p>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg"><img src="assets/languages-light.svg" width="49%" alt="Languages: TypeScript 70%, JavaScript 29%, Java 1%, Python 0%"></picture>
